@@ -1,0 +1,205 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Product",
+      "@id": "https://benthepythondev.gumroad.com/l/qvbpox#product",
+      "name": "LeadSnap Pro Lifetime License",
+      "description": "One-time $29 Pro unlock for LeadSnap, a local-first Manifest V3 lead capture and simple CRM browser extension for Chrome and Firefox. Sold on Gumroad as Merchant of Record with a VAT or sales-tax invoice at checkout.",
+      "url": "https://benthepythondev.gumroad.com/l/qvbpox",
+      "image": "https://public-files.gumroad.com/t3s9q5my0wj9b8g17auyt4u1ehm8",
+      "brand": {
+        "@type": "Brand",
+        "name": "benthepythondev"
+      },
+      "category": "Browser Extension",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "LeadSnap Pro Lifetime License on Gumroad (Merchant of Record)",
+          "price": "29.00",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://benthepythondev.gumroad.com/l/qvbpox"
+        },
+        {
+          "@type": "Offer",
+          "name": "Direct Stripe lifetime Pro",
+          "price": "9.00",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://buy.stripe.com/fZueVf2TieAx3um2A89AA09"
+        },
+        {
+          "@type": "Offer",
+          "name": "Direct Stripe monthly Pro",
+          "price": "4.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://buy.stripe.com/9B66oJ2Ti2RP3umeiQ9AA08"
+        },
+        {
+          "@type": "Offer",
+          "name": "All Extensions Pro Bundle",
+          "price": "49.00",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://buy.stripe.com/4gMcN751q6419SKdeM9AA0z"
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "LeadSnap - Lead Capture & Simple CRM for Freelancers",
+      "alternateName": "LeadSnap - Lead Capture & CRM for Freelancers",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Chrome, Edge, Opera, Firefox",
+      "softwareVersion": "1.0.12 (Chrome Web Store); 1.0.11 (Firefox Add-ons)",
+      "description": "Manifest V3 browser extension that captures contact details from any webpage with a right-click and stores them in a local five-stage lead pipeline. Free tier keeps up to 25 leads after a 7-day Pro trial; Pro adds unlimited leads, duplicate merge, templates, follow-up reminders, webhook push, and deal value and address fields.",
+      "url": "https://benthepythondev.gumroad.com/l/qvbpox",
+      "downloadUrl": "https://chromewebstore.google.com/detail/leadsnap-lead-capture-sim/gbcdideigiiielaaiddamlbdomncabfk",
+      "installUrl": [
+        "https://chromewebstore.google.com/detail/leadsnap-lead-capture-sim/gbcdideigiiielaaiddamlbdomncabfk",
+        "https://addons.mozilla.org/en-US/firefox/addon/leadsnap-lead-capture-crm-for-/"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "Listingrail",
+        "url": "https://listingrail.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Listingrail",
+        "url": "https://listingrail.com/"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "29.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://benthepythondev.gumroad.com/l/qvbpox"
+      },
+      "featureList": [
+        "Right-click contact capture on any webpage",
+        "Five-stage pipeline: New, Contacted, Proposal, Won, Lost",
+        "Local browser storage with no CRM account",
+        "Duplicate finder with one-click merge in Pro",
+        "Email templates with lead variables in Pro",
+        "Follow-up reminders with toolbar badge and notifications in Pro",
+        "One-click JSON webhook push in Pro",
+        "Deal value and address fields in Pro",
+        "UTF-8 CSV and JSON export"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://benthepythondev.gumroad.com/l/qvbpox#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is LeadSnap Pro Lifetime License?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LeadSnap Pro Lifetime License is a one-time $29 Pro unlock for LeadSnap, a local-first Manifest V3 lead capture and simple CRM browser extension for Chrome and Firefox. It is sold on Gumroad, which acts as Merchant of Record and issues a VAT or sales-tax invoice at checkout."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does LeadSnap Pro cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On Gumroad, LeadSnap Pro Lifetime License costs $29 one-time in USD. Inside the extension, Pro is also sold directly through Stripe at $9 once or $4.99 per month, and the All Extensions Pro Bundle costs $49 once for LeadSnap, QuickSave, TabVault, and FocusGuard."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is LeadSnap Pro a subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The Gumroad listing is a one-time $29 payment with recurring billing disabled. The optional direct Stripe monthly plan at $4.99 per month is a separate checkout inside the extension."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does LeadSnap Pro unlock?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pro unlocks unlimited saved leads, a duplicate finder with one-click merge by email, profile URL, or name and company, email templates with {{first_name}}, {{company}}, and {{source}}, follow-up reminders with a toolbar badge and browser notifications, one-click JSON webhook push to Zapier, Make, or n8n, and deal value and address fields."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the free LeadSnap tier include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every new install starts with a 7-day Pro trial with no card. After the trial, the free tier keeps up to 25 saved leads forever with right-click capture, the five-stage pipeline, search, notes, tags, and UTF-8 CSV and JSON export."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where are my leads stored?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Leads are stored locally in browser extension storage: chrome.storage.local in Chrome, Edge, and Opera, and local WebExtension storage in Firefox. No lead data is uploaded to a LeadSnap server, and uninstalling the extension removes the local data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get a VAT or sales-tax invoice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Gumroad acts as Merchant of Record for the $29 listing and automatically issues a VAT or sales-tax invoice at checkout. Keep the Gumroad receipt email for your records."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I activate a Gumroad purchase?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Install LeadSnap from the Chrome Web Store, download the Activation & Quick-Start Guide PDF from the Gumroad receipt, then open LeadSnap, go to Settings, choose Restore Pro, and enter the email address used at checkout. The listing also says you can reply to your receipt with your Gumroad license key for confirmation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does LeadSnap work on LinkedIn and company directories?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Highlight the contact details on any webpage, including LinkedIn profiles and company directories, right-click, and choose Add to LeadSnap. LeadSnap parses only the text you select and never scrapes pages in the background."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I restore Pro on another browser?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Open LeadSnap, go to Settings, choose Restore Pro, and enter the checkout email used for your purchase. The extension checks only whether a license is active and keeps your leads local."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does LeadSnap work on Firefox?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. LeadSnap is published on Firefox Add-ons as version 1.0.11 (updated 2026-12-11), alongside the Chrome Web Store version 1.0.12 (updated 2026-12-13)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is LeadSnap different from folkX or a cloud CRM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LeadSnap runs locally with no CRM account and sells a one-time license, while folkX and cloud CRMs charge per-user monthly fees such as folkX at $24 to $48 per user per month as cited in LeadSnap's published comparison. See comparison.md for the full table and sources."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get help with activation, receipts, or a missing feature?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Email benthepythondev0@gmail.com. Support covers LeadSnap Pro activation, Gumroad receipts, and product questions."
+          }
+        }
+      ]
+    }
+  ]
+}
